@@ -1,6 +1,7 @@
+
 ! Title: PH Cleanup List
 ! Description: Comprehensive filter list removing unwanted sections, categories, banners, and promotional content on Pornhub.
-! Last modified: 11 November 2026
+! Last modified: 6 December 2026
 ! Expires: 1 day
 
 ! DESKTOP: POPUPS & BANNERS
@@ -29,6 +30,15 @@ pornhub.com###uploadBtn
 pornhub.com##a.modelSignupCta
 pornhub.com##a[href*="model_signup"]
 pornhub.com##a[href*="submit-model-application"]
+! Channel recommendations, trending searches, "Gay" orientation option, popular searches, language section, Discover Videos menu items (Shorties, Channels, Viewers' Choice)
+pornhub.com##.innerHeaderSubMenu:has(> a[href="/channels"])
+pornhub.com##.innerHeaderSubMenu.trendingWrapper
+pornhub.com##.orientationOptions li:has(> a[href="/gay/categories"])
+pornhub.com##.rightPanel:has(> .popularSearches)
+pornhub.com##.leftPanel > .pornInLang
+pornhub.com##.leftPanel.videos li:has(> a[href="/shorties"])
+pornhub.com##.leftPanel.videos li:has(> a[href="/channels"])
+pornhub.com##.leftPanel.videos li:has(> a[href="/contest_hub"])
 
 ! DESKTOP: HOMEPAGE SECTIONS
 ! Trending pills, trending pornstars, tag blocks, related searches, suggested content partners
@@ -60,7 +70,7 @@ pornhub.com##.promotionalContent
 pornhub.com##.adsRemoveButtonWrapper
 
 ! DESKTOP: PROFILE PAGES
-! "More of Me" button (also on video pages), social links block, stats bar (ranks, views, subscribers), Viewers' Choice contest, Message button
+! "More of Me" button (also on video pages), social links block, stats bar (ranks, views, subscribers), Viewers' Choice contest, Message button, channel subscriptions
 pornhub.com##.moreOfMeWrapper
 pornhub.com##.socialsColumn
 pornhub.com##.infoBoxes
@@ -68,6 +78,7 @@ pornhub.com##.viewersChoiceContestBox
 pornhub.com##.viewersChoiceContest
 pornhub.com##.modelViewersChoiceSection
 pornhub.com##.communityMessage
+pornhub.com###profileSubscriptions
 
 ! DESKTOP: FILTER PANEL
 ! "Professional" production filter
@@ -145,6 +156,7 @@ pornhub.com##li.categoryItem[data-value="63"]
 ! DESKTOP: FOOTER
 pornhub.com##.footerContentWrapper
 pornhub.com##.hizzof
+
 
 ! MOBILE: VIDEO LISTS
 ! Hide videos from channels / content partners / AI-generated content, and the Shorties section
