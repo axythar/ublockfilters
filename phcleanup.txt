@@ -1,27 +1,27 @@
 
 ! Title: PH Cleanup List
 ! Description: Comprehensive filter list removing unwanted sections, categories, banners, and promotional content on Pornhub.
-! Last modified: 12 December 2026
+! Last modified: 13 December 2026
 ! Expires: 1 day
 
-! DESKTOP: POPUPS & BANNERS
+! Desktop: Popups & Banners
 pornhub.com###cookieBanner
 pornhub.com###countryRedirectMessage
 pornhub.com###welcome
 
-! DESKTOP: HEADER & NAVIGATION
-! Network bar, main nav, orientation switcher, "gay" link
+! Desktop: Header & Navigation
+! Network bar, main nav, orientation switcher and "gay" link.
 pornhub.com##.networkBarWrapper
 pornhub.com###desktopNavigation
 pornhub.com##.orientationMenuWrap
 pornhub.com##a.orientation[href*="gay"]
-! Specific menu items, inbox/notification icons, upload button
+! Specific menu items, inbox/notification icons and upload button.
 pornhub.com##li#menuItem5
 pornhub.com##li#menuItem7
 pornhub.com##li#menuItem8
 pornhub.com##li.notificationIcon
 pornhub.com##.uploadBtnContent
-! Account menu links (model, translator, FAQ, support), upload link, model program banner
+! Account menu links (model, translator, FAQ, support), upload link and model program banner.
 pornhub.com##a.menuLink[href="/user/verification"]
 pornhub.com##a.menuLink[href="/translate/sign_up"]
 pornhub.com##a.menuLink[href*="help.pornhub.com"]
@@ -30,7 +30,7 @@ pornhub.com###uploadBtn
 pornhub.com##a.modelSignupCta
 pornhub.com##a[href*="model_signup"]
 pornhub.com##a[href*="submit-model-application"]
-! Channel recommendations, trending searches, "Gay" orientation option, popular searches, language section, Discover Videos menu items (Shorties, Channels, Viewers' Choice)
+! Channel recommendations, trending searches, "Gay" orientation option, popular searches, language section and Discover Videos menu items (Shorties, Channels, Viewers' Choice).
 pornhub.com##.innerHeaderSubMenu:has(> a[href="/channels"])
 pornhub.com##.innerHeaderSubMenu.trendingWrapper
 pornhub.com##.orientationOptions li:has(> a[href="/gay/categories"])
@@ -40,8 +40,8 @@ pornhub.com##.leftPanel.videos li:has(> a[href="/shorties"])
 pornhub.com##.leftPanel.videos li:has(> a[href="/channels"])
 pornhub.com##.leftPanel.videos li:has(> a[href="/contest_hub"])
 
-! DESKTOP: HOMEPAGE SECTIONS
-! Trending pills, trending pornstars, tag blocks, related searches, suggested content partners
+! Desktop: Homepage Sections
+! Trending pills, trending pornstars, tag blocks, related searches and suggested content partners.
 pornhub.com##.trendingPillsTitle
 pornhub.com##.trendingPillsContainer
 pornhub.com##.pornstarSearchesListWrapper
@@ -49,13 +49,13 @@ pornhub.com##.tagsForWomen
 pornhub.com##.sectionWrapper.relatedSearchTermsBottom
 pornhub.com##section:has(> .headerBg a[href="/user/discover/popular_content_partners"])
 
-! DESKTOP: VIDEO LISTS
-! Hide videos from content partners and AI-generated videos
+! Desktop: Video Lists
+! Hide videos from content partners and AI-generated videos.
 pornhub.com##li.pcVideoListItem:has(.producer-icon)
 pornhub.com##li.pcVideoListItem:has(.ph-icon-ai)
 
-! DESKTOP: VIDEO PAGE
-! Comments, playlists, clip/report/more/translate buttons, sponsored badge, "Remove Ads" button
+! Desktop: Video Page
+! Comments, playlists, clip/report/more/translate buttons, sponsored badge and "Remove Ads" button.
 pornhub.com###under-player-comments
 pornhub.com##li.js-videoTab[data-tab="comments"]
 pornhub.com###under-player-playlists
@@ -70,8 +70,8 @@ pornhub.com##.translateWrapper
 pornhub.com##.promotionalContent
 pornhub.com##.adsRemoveButtonWrapper
 
-! DESKTOP: PROFILE PAGES
-! "More of Me" button (also on video pages), social links block, stats bar (ranks, views, subscribers), Viewers' Choice contest, Message button, channel subscriptions
+! Desktop: Profile Pages
+! "More of Me" button (also on video pages), social links block, stats bar (ranks, views, subscribers), Viewers' Choice contest, Message button and channel subscriptions.
 pornhub.com##.moreOfMeWrapper
 pornhub.com##.socialsColumn
 pornhub.com##.infoBoxes
@@ -81,11 +81,11 @@ pornhub.com##.modelViewersChoiceSection
 pornhub.com##.communityMessage
 pornhub.com###profileSubscriptions
 
-! DESKTOP: FILTER PANEL
-! "Professional" production filter
+! Desktop: Filter Panel
+! "Professional" production filter.
 pornhub.com##li[data-origin-id="production-professional"]
 
-! DESKTOP: HIDDEN CATEGORIES, CATEGORIES PAGE (by category ID)
+! Desktop: Hidden Categories, Categories Page (by category ID)
 pornhub.com##li.catPic[data-category="76"]
 pornhub.com##li.catPic[data-category="512"]
 pornhub.com##li.catPic[data-category="92"]
@@ -119,7 +119,7 @@ pornhub.com##li.catPic[data-category="38"]
 pornhub.com##li.catPic[data-category="81"]
 pornhub.com##li.catPic[data-category="181"]
 
-! DESKTOP: HIDDEN CATEGORIES, FILTER DRAWER (by category ID)
+! Desktop: Hidden Categories, Filter Drawer (by category ID)
 pornhub.com##li.categoryItem[data-value="76"]
 pornhub.com##li.categoryItem[data-value="512"]
 pornhub.com##li.categoryItem[data-value="92"]
@@ -154,26 +154,26 @@ pornhub.com##li.categoryItem[data-value="81"]
 pornhub.com##li.categoryItem[data-value="181"]
 pornhub.com##li.categoryItem[data-value="63"]
 
-! DESKTOP: FOOTER
+! Desktop: Footer
 pornhub.com##.footerContentWrapper
 pornhub.com##.hizzof
 
 
-! MOBILE: VIDEO LISTS
-! Hide videos from channels / content partners / AI-generated content, and the Shorties section
+! Mobile: Video Lists
+! Hide videos from channels / content partners / AI-generated content and the Shorties section.
 pornhub.com##li[data-video-id]:has(.badgeIcon.channel-icon)
 pornhub.com##li[data-video-id]:has(.producer-icon)
 pornhub.com##li[data-video-id]:has(.isAiButton)
 pornhub.com##li.shortiesBox:has(.channel-icon)
 pornhub.com###shortiesListSection
 
-! MOBILE: HOMEPAGE & BANNERS
+! Mobile: Homepage & Banners
 pornhub.com##.relatedSearchTermsWrapper
 pornhub.com###welcomeVideoMsg
 pornhub.com##.js-categoryTopAd
 pornhub.com##a.eudsaLink
 
-! MOBILE: SIDE MENU
+! Mobile: Side Menu
 pornhub.com###leftMenu a.menuLink.clips
 pornhub.com###leftMenu a.menuLink.shorties
 pornhub.com###leftMenu .pornstarNavigation
@@ -186,14 +186,14 @@ pornhub.com###leftMenu a.menuLink[href="https://www.pornhub.com/insights/"]
 pornhub.com###leftMenu a.menuLink[href="https://www.pornhub.com/sex/"]
 pornhub.com###leftMenu .menuLink.halfWidth:has(a[href*="pornhubapparel.com"])
 
-! MOBILE: VIDEO PAGE
-! Button bar under the player, top comment, comments tab
+! Mobile: Video Page
+! Button bar under the player, top comment and comments tab.
 pornhub.com##.underThumbButtons
 pornhub.com##.mostPopularComment
 pornhub.com##li.commentsTab
 
-! MOBILE: PROFILE PAGES
-! Message and Links buttons, Clips/Photos/GIFs/About tabs, Achievements
+! Mobile: Profile Pages
+! Message and Links buttons, Clips/Photos/GIFs/About tabs and Achievements.
 pornhub.com##.ctaListItem:has(a[href^="/chat/index"])
 pornhub.com##.ctaListItem:has(.js-links-trigger-btn)
 pornhub.com###profileClips
@@ -202,5 +202,5 @@ pornhub.com##li.fourMenuBlocks:has(a[href$="/gifs"])
 pornhub.com##li.fourMenuBlocks:has(a[href$="/about"])
 pornhub.com##section.sectionWrapper:has(a[href$="/achievements"])
 
-! MOBILE: FOOTER
+! Mobile: Footer
 pornhub.com##footer.js-mainFooter

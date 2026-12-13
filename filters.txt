@@ -1,6 +1,6 @@
 ! Title: Personal uBlock Origin Filters
 ! Description: My personal uBlock Origin filter list
-! Last modified: 13 November 2026
+! Last modified: 13 December 2026
 ! Expires: 1 day
 
 reddit.com##.infobar-toaster-container
@@ -36,7 +36,7 @@ reddit.com##button#header-action-item-chat-button
 reddit.com##a[href="https://reddit.com/avatar"]
 reddit.com###drafts-list-item
 
-! Mobile menu
+! Mobile Menu
 reddit.com##rpl-modal-card ul > faceplate-tracker[noun="edit_avatar"]
 reddit.com##rpl-modal-card ul > faceplate-tracker[source="achievements"]
 reddit.com##rpl-modal-card ul > faceplate-tracker[source="earn"]

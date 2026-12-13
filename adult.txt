@@ -1,6 +1,6 @@
 ! Title: Personal uBlock Origin Filters - Adult Content
 ! Description: My personal filter list for hiding NSFW content on Reddit and Wykop.
-! Last modified: 12 October 2026
+! Last modified: 13 December 2026
 ! Expires: 1 day
 
 reddit.com##.thing[data-domain$="redgifs.com"]
